@@ -418,6 +418,10 @@ body {
   display: none;
 }
 
+.route-card.is-collapsed .route-card__summary {
+  display: none;
+}
+
 .route-card__error {
   margin: 0;
   font-family: var(--font-mono);
